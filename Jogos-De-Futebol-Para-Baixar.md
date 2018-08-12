@@ -1,0 +1,12 @@
+
+Como o nome diz, o treinador de futebol permite construir um time de futebol e gerenciá-lo. O videogame é muito mais parecido com um RPG e precisa de muita dedicação se você quiser levar seu clube de futebol ao segundo nível.
+
+Você não apenas tem que tomar decisões essenciais para o seu clube de golfe, no entanto, além disso, você tem que manter os jogadores unidos também. Para isso, você precisa completar as coisas certas para que os jogadores sejam proficientes em todas as turnês. Além disso, você pode possuir um líder de grupo cujo trabalho será controlar o comportamento da equipe. Uma coisa boa sobre isso a partir da última versão é que o vídeo game mostra dados completos, onde o jogador será um bom líder de equipe, bem como também outras informações sobre os jogadores também.
+
+Ainda outra coisa que eles trabalharam agora é o momento. Dê atenção ao escotismo, [jogos de futebol para baixar](http://www.brasfoot2k.com/jogos-de-futebol) trabalho mais importante de você como gerente de clube é sempre dar um lance no jogador ideal. A versão atual não exibe informações do jogador, como mostrado nos modelos anteriores. Esses dados podem tornar significativamente menos difícil fazer lances no lugar ideal.
+
+![](http://www.itp.net/images/content/580703/article/5847-i-can-fo_article.jpg)
+
+Existem várias possibilidades no video game. É possível encontrar um talento bruto, treiná-lo grandeza, no final, ele pode ser considerado um viciado em drogas. Isso vai arruinar todo o seu trabalho duro e você vai funcionar como principal para enfrentar os resultados. Além disso, você pode encontrar muitas ciências médicas que lhe dizem como reduzir os danos de seus jogadores e orienta sobre o que exatamente está causando esses ferimentos. A porcentagem de lesões é significativamente maior dentro do videogame em comparação com a vida real. Confira alguns jogos de futebol que você precisa deles.
+
+As imagens do jogo continuam muito fracas e existem problemas com o controlador também. O jogador pode mirar em algum ponto e a bola será chutada para outro. Diretor de futebol irá mantê-lo ligado à tela de 24 horas. O jogo é melhor para jogar, no entanto, é mais sims em comparação com o habitual videojogo de futebol.
